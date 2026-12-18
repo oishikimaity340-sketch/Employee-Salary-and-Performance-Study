@@ -1,6 +1,4 @@
-I'll open your notebook and read through it so I can describe it.
-
-# Description of `Oishiki_Maity.ipynb`
+ # Description of `Oishiki_Maity.ipynb`
 
 This notebook is an **exploratory data analysis (EDA) of an employee HR dataset**. It covers loading the data, cleaning it, and then visualising relationships between a few employee attributes. It uses Python with pandas, NumPy, Matplotlib and Seaborn.
 
@@ -27,5 +25,3 @@ Each main chart is also saved as a PNG file (`graph1` to `graph4`).
 ## Notes
 - The second strip plot uses the raw `df` rather than `df_clean`, so it still includes nulls and duplicates. You may want to switch it to `df_clean` for consistency.
 - The notebook has no markdown cells, so adding short headings and conclusions would make it easier to read.
-
-I can also write this up as a short report, a README, or a project summary for submission. Let me know which format you need.
